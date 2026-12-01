@@ -1,0 +1,13 @@
+[project]
+name = "durations"
+version = "0.1.0"
+description = "Conversion entre durées textuelles (« 1h30m ») et secondes."
+requires-python = ">=3.12"
+dependencies = []
+
+[dependency-groups]
+dev = ["pytest>=8"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
